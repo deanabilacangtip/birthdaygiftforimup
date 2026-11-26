@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Gift For Imup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas id="magic" aria-hidden="true"></canvas>
+
+  <main class="stage">
+    <div class="book" id="book">
+
+      <!-- SLIDE 1: COVER -->
+      <section class="page cover active" aria-label="Cover">
+        <div class="art"><img src="Images/Foto Princes.png" alt="A princess and a unicorn before a pink fairytale castle"></div>
+        <div class="content">
+          <p class="kicker">Once upon a time, a wonderful girl was born&hellip;</p>
+          <h1>Happy<br>Birthday</h1>
+          <p class="name" data-text="friendName"></p>
+          <p>A little storybook, made just for you.</p>
+          <button class="btn" data-next>Open the story</button>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: PHOTOS -->
+      <section class="page" aria-label="Our memories">
+        <div class="content wide">
+          <p class="kicker">Chapter One</p>
+          <h2>Ini foto-foto imup kita hihi</h2>
+          <div class="gallery">
+            <figure class="frame">
+              <div class="photo"><span>Add<br><b>photos/photo1.jpg</b></span><img src="Images/Foto1.jpeg" alt="Us, memory one"></div>
+              <figcaption data-text="caption1"></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="photo"><span>Add<br><b>photos/photo2.jpg</b></span><img src="Images/Foto2.jpeg" alt="Us, memory two"></div>
+              <figcaption data-text="caption2"></figcaption>
+            </figure>
+            <figure class="frame">
+              <div class="photo"><span>Add<br><b>photos/photo3.jpg</b></span><img src="Images/Foto3.jpeg" alt="Us, memory three"></div>
+              <figcaption data-text="caption3"></figcaption>
+            </figure>
+          </div>
+          <p>Dari banyaknya hal yang uda kita lewati, banyak momen random yang gabisa dilupain ya, inget kan kita pernah 'KUNDURAN MOLEN', terus diganggu kunti pas sholat HAHAHHHA, moment paling ngakak yg selalu diinget hhhh ga punya foto tp punya cerita...</p>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: FUNNY QUESTION -->
+      <section class="page" aria-label="A very serious question">
+        <div class="content">
+          <p class="kicker">Chapter Two: Tes Seberapa Imup Kamu</p>
+          <h2>A Funny Question</h2>
+          <div class="crown" aria-hidden="true">👑</div>
+          <p class="question">Kegiatan apa yang selalu kita lakukan saat ketemu?</p>
+          <div class="answers" id="answers">
+            <button class="btn" id="yes">Ghibah, foto-foto, ketawa</button>
+            <button class="btn ghost" id="no">Belajar dan mengaji</button>
+          </div>
+          <p class="reply" id="reply" aria-live="polite">Choose wisely. The unicorn is watching.</p>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: MESSAGE AND PRAYERS -->
+      <section class="page" aria-label="A letter for you">
+        <div class="content wide">
+          <p class="kicker">Chapter Three</p>
+          <h2>Surat Kecil untuk Alifa</h2>
+          <article class="letter">
+            <p>Dear <span data-text="friendName"></span>,</p>
+            <p>Happy birthday ya cil, I just wanna say that i'm so grateful bisa temenan sama kamu smpe sekarang... Makasiii yaa uda jadi bagian dari banyak cerita, tawa, dan hal random yang mungkin ga akan pernah aku lupain.</p>
+            <p>On ur special day, i pray that God blesses you with good health, a peaceful heart, and a long and happy life. Semoga selalu dipermudah segala urusanmu, dilancarin skripsi dan pekerjaanmu, i hope ur dreams come true at the right time according to God.</p>
+            <p>May u always be surrounded by people who love u sincerely. When ur life feels heavy, capek, sedih, atau feels like dunia lagi ga berpihak on u, semoga kamu selalu diberi kekuatan dan kesabaran, and remember that u never have to carry it alone, ada aku disini asekk just call me bub🤍</p>
+            <p class="sign">With all my love,<br><span data-text="myName"></span></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SLIDE 5: FUNNY CLOSING -->
+      <section class="page cover ending" aria-label="The end">
+        <div class="art"><img src="Images/Foto Princes.png" alt=""></div>
+        <div class="content">
+          <p class="kicker">The final chapter</p>
+          <h2>The End&hellip;<br></h2>
+          <p><b>Last but not least, </b>tetep jadi alifa yang aku kenal yaa!!! </p>
+          <p>Semoga kamu selalu punya alasan untuk terus bahagia nyakk <b>u deserve to be happy</b>🤍</p>
+          <button class="btn" id="gift">Claim your present</button>
+          <div class="coupon" id="coupon" hidden>
+            <strong>Royal Coupon</strong>
+            Good for 1 big hug, 1 long gossip session, and 1 sweet kiss from me muachhh
+          </div>
+          <button class="btn ghost" id="replay">Read it again</button>
+        </div>
+      </section>
+    </div>
+
+    <nav class="controls" aria-label="Story pages">
+      <button class="arrow" id="prev" aria-label="Previous page">&#10094;</button>
+      <div class="dots" id="dots"></div>
+      <button class="arrow" id="next" aria-label="Next page">&#10095;</button>
+    </nav>
+  </main>
+
+<audio id="song" src="Music/hbd.mp3" loop preload="auto"></audio>
+<button class="btn ghost music" id="music">🎵 Play music</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
